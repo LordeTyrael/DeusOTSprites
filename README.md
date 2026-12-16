@@ -1,6 +1,6 @@
 # DeusOT Sprites
 
-Sprite assets from DeusOT (custom Tibia 12 client), exported from the client's LZMA sprite sheets (`sprites-*.bmp.lzma` + `catalog-content.json` + `appearances-*.dat`) into individual PNGs.
+Sprite assets from DeusOT (Tibia 16.1.53 client), exported from the client's LZMA sprite sheets (`sprites-*.bmp.lzma` + `catalog-content.json` + `appearances-*.dat`) into individual PNGs.
 
 Most files are sheets, not single frames. Dimensions are multiples of the sprite cell size, so animation sits inside the same image. An outfit at 256×576 is a 4×9 grid of 64×64 cells, and effects are tall strips of stacked frames.
 
